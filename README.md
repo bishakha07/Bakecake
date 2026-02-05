@@ -1,4 +1,4 @@
-# Bake-Cake Website 🍰
+# Bakecake Website 🍰
 
 This is a bakery landing page created using HTML and CSS as part of my learning practice.
 
